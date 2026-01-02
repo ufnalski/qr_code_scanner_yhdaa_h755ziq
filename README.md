@@ -15,7 +15,7 @@ My goal was to communicate with a USB QR code scanner, e.g. [YHD-1100D](https://
 Don't worry :slightly_smiling_face: Just log in to MyST and hit Alt-K to generate /Drivers/CMCIS/ and /Drivers/STM32H7xx_HAL_Driver/ based on the .ioc file. After a couple of seconds your project will be ready for building.
 
 > [!IMPORTANT]
-> Some mouses (mice[^3]) use one byte per axis, other go for two bytes. A random mouse from my drawer (HIRO Aero) uses twelve bits per axis, i.e. three bytes are used to code two signed integer values. Be prepared to rewrite the code to read a random mouse in the lab!
+> Some mouses (mice[^3]) use one byte per axis, other go for two bytes. A random mouse from my drawer (HiRO AERO [V.1]) uses twelve bits per axis, i.e. three bytes are used to code two signed integer values. Be prepared to rewrite the code to read a random mouse in the lab! It turns out that the updated HiRO AERO [V.2] uses [two bytes per axis](https://github.com/ufnalski/usb_host_hiro_aero_v2_mouse_h755ziq).
 
 > [!NOTE]
 > An exemplary lab activity can be moving the rectangle on the OLED display (press the blue button to see it) using a stock mouse.
