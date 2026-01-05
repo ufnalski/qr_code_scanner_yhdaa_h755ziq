@@ -45,3 +45,5 @@ Create your own [home laboratory/workshop/garage](http://ufnalski.edu.pl/control
 210+ challenges to start from: [Control Engineering for Hobbyists at the Warsaw University of Technology](http://ufnalski.edu.pl/control_engineering_for_hobbyists/Control_Engineering_for_Hobbyists_list_of_challenges.pdf).
 
 Initial commit date: :two::seven:.:one::two:.:two::zero::two::five:. To my gorgeous :two::two:-year-old wife, thank you for always being there for me :grey_exclamation:
+
+Let's learn something from [cats](https://www.youtube.com/watch?v=FPaKi9Gs2Vo) :sunglasses:
